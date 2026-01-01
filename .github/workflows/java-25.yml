@@ -5,9 +5,7 @@ name: Java 25 CI with Maven
 
 on:
   push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
+    branches: ["hardci300-*"]
 
 jobs:
   build:
