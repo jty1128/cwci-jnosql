@@ -152,7 +152,7 @@ final class MapperUpdate extends AbstractMapperQuery implements
 
     @Override
     public void execute() {
-        var query = new SemistructureUpdateQuery(entity, elements, condition);
+        var query = new SemistructureUpdateQuery(entity, elements, queryCondition());
         this.template.update(query);
     }
 }

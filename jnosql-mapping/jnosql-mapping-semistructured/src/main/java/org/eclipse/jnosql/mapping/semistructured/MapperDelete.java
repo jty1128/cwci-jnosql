@@ -131,7 +131,7 @@ final class MapperDelete extends AbstractMapperQuery implements MapperDeleteFrom
 
 
     private DeleteQuery build() {
-        return new MappingDeleteQuery(entity, condition);
+        return new MappingDeleteQuery(entity, queryCondition());
     }
 
     @Override
