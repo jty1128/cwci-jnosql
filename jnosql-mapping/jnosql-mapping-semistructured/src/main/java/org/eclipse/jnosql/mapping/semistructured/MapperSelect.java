@@ -173,7 +173,7 @@ final class MapperSelect extends AbstractMapperQuery implements MapperFrom, Mapp
         return this;
     }
     private SelectQuery build() {
-        return new MappingQuery(sorts, limit, start, condition, entity, List.of());
+        return new MappingQuery(sorts, limit, start, queryCondition(), entity, List.of());
     }
 
     @Override
